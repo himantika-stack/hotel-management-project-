@@ -1,0 +1,68 @@
+<!-- index.html (unchanged, included for completeness) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hotel Booking Form</h1>
+        
+        <form id="bookingForm" onsubmit="return handleBooking(event)">
+            <div class="form-group">
+                <label for="fullName">Full Name:</label>
+                <input type="text" id="fullName" name="fullName" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="checkIn">Check-in Date:</label>
+                <input type="date" id="checkIn" name="checkIn" required>
+            </div>
+
+            <div class="form-group">
+                <label for="checkOut">Check-out Date:</label>
+                <input type="date" id="checkOut" name="checkOut" required>
+            </div>
+
+            <div class="form-group">
+                <label for="guests">Number of Guests:</label>
+                <select id="guests" name="guests" required>
+                    <option value="">Select number of guests</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="roomType">Room Type:</label>
+                <select id="roomType" name="roomType" required>
+                    <option value="">Select room type</option>
+                    <option value="single">Standard room - ₹1050/night</option>
+                    <option value="double">Deluxe room- ₹1200/night</option>
+                    <option value="suite">Family room - ₹2050/night</option>
+                </select>
+            </div>
+
+            <button type="submit" class="submit-btn">Book Now</button>
+        </form>
+
+        <div id="confirmation" class="confirmation hidden">
+            <h2>Booking Confirmation</h2>
+            <div id="bookingDetails"></div>
+            <button onclick="resetForm()" class="reset-btn">Make Another Booking</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 

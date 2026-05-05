@@ -1,0 +1,60 @@
+<form class="grid" id="availabilityForm">
+    <input type="date" id="arrival" name="arrival" placeholder="Arrival Date" required>
+    <input type="date" id="departure" name="departure" placeholder="Departure Date" required>
+    <input type="number" id="adults" name="adults" placeholder="Adults" min="1" required>
+    <input type="number" id="children" name="children" placeholder="Children" min="0" required>
+    <button type="submit">Check Availability</button>
+  </form>
+  
+  <!-- Display summary here -->
+  <div id="summary" style="margin-top: 20px; font-family: sans-serif; color: green;"></div>
+  
+  <script>
+    document.getElementById("availabilityForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // Prevent form from submitting normally
+  
+      const arrival = document.getElementById("arrival").value;
+      const departure = document.getElementById("departure").value;
+      const adults = parseInt(document.getElementById("adults").value);
+      const children = parseInt(document.getElementById("children").value);
+      const summaryDiv = document.getElementById("summary");
+  
+      // Clear previous summary
+      summaryDiv.innerHTML = '';
+  
+      // Validate data using if...else
+      if (!arrival || !departure || isNaN(adults) || isNaN(children)) {
+        summaryDiv.style.color = "red";
+        summaryDiv.innerHTML = "Please fill in all fields correctly.";
+      } else if (new Date(departure) <= new Date(arrival)) {
+        summaryDiv.style.color = "red";
+        summaryDiv.innerHTML = "Departure date must be after arrival date.";
+      } else if (adults < 1) {
+        summaryDiv.style.color = "red";
+        summaryDiv.innerHTML = "At least one adult is required.";
+      } else {
+        // All data is valid — show the summary
+        summaryDiv.style.color = "green";
+        summaryDiv.innerHTML = `
+          <h3>Booking Summary</h3>
+          <p><strong>Arrival Date:</strong> ${arrival}</p>
+          <p><strong>Departure Date:</strong> ${departure}</p>
+          <p><strong>Adults:</strong> ${adults}</p>
+          <p><strong>Children:</strong> ${children}</p>
+          <p>✅ All inputs look good. Redirecting...</p>
+        `;
+  
+        // Optional: Delay then redirect
+        setTimeout(() => {
+          const queryParams = new URLSearchParams({
+            arrival,
+            departure,
+            adults,
+            children
+          }).toString();
+  
+          window.location.href = `availabilityconfirm.html?${queryParams}`;
+        }, 2000); // 2-second pause to let user see the summary
+      }
+    });
+  </script> ye to sirf js h ha 

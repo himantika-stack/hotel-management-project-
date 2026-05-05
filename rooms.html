@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms - Duraan Hotel</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f0f0f0;
+      color: #232222;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #1677d7;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    header h1 {
+      margin-bottom: 0.5rem;
+    }
+
+    #header-message {
+      margin-top: 1rem;
+      font-weight: bold;
+      color: #4caf50;
+    }
+
+    .room-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      padding: 3rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .room-card {
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .room-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .room-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .room-card .info {
+      padding: 1rem;
+    }
+
+    .room-card h3 {
+      color: #2c3e50;
+      margin-bottom: 0.5rem;
+    }
+
+    .room-card p {
+      color: #555;
+    }
+
+    .availability-btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background-color: #2776c6;
+      color: white;
+      text-decoration: none;
+      border-radius: 2px;
+      transition: background-color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .availability-btn:hover {
+      background-color: #1a242f;
+    }
+
+    footer {
+      background-color:#1677d7;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    .availability-message {
+      text-align: center;
+      margin-top: 1rem;
+      font-weight: bold;
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Our Rooms</h1>
+    <p>Find the perfect room for your stay with Duraan Hotel</p>
+    <div id="header-message"></div>
+  </header>
+
+  <section class="room-container">
+    <div class="room-card">
+      <img src="Images/room-7.png" alt="Standard Room">
+      <div class="info">
+        <h3>Standard Room</h3>
+        <p>Cozy and affordable, ideal for solo travelers or couples. Comes with free Wi-Fi, TV, and air-conditioning.</p>
+        <button class="availability-btn" onclick="checkAvailability('Standard Room')">Check Availability</button>
+      </div>
+    </div>
+
+    <div class="room-card">
+      <img src="Images/room-6.png" alt="Deluxe Room">
+      <div class="info">
+        <h3>Deluxe Room</h3>
+        <p>Spacious and elegant with upgraded furnishings, a mini bar, and great views. Perfect for business or leisure.</p>
+        <button class="availability-btn" onclick="checkAvailability('Deluxe Room')">Check Availability</button>
+      </div>
+    </div>
+
+    <div class="room-card">
+      <img src="Images/room-5.png" alt="Executive Suite">
+      <div class="info">
+        <h3>Executive Suite</h3>
+        <p>Premium comfort with a separate lounge, king-size bed, and personalized services for VIP guests.</p>
+        <button class="availability-btn" onclick="checkAvailability('Executive Suite')">Check Availability</button>
+      </div>
+    </div>
+
+    <div class="room-card">
+      <img src="Images/room-4.png" alt="Family Room">
+      <div class="info">
+        <h3>Family Room</h3>
+        <p>Spacious accommodation for the whole family with multiple beds and all modern conveniences.</p>
+        <button class="availability-btn" onclick="checkAvailability('Family Room')">Check Availability</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="message" class="availability-message"></div>
+
+  <footer>
+    <p>&copy; 2025 Duraan Hotel. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function checkAvailability(roomType) {
+      const messageDiv = document.getElementById('message');
+      const headerMessage = document.getElementById('header-message');
+      const message = `${roomType} is available! Book now.`;
+      messageDiv.textContent = message;
+      headerMessage.textContent = message;
+    }
+  </script>
+</body>
+</html>

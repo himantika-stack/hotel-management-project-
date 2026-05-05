@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Wellness - Fitness Center</title>
+    <link rel="stylesheet" href="fitness.css">
+</head>
+<body>
+    <div class="container">
+        
+        <header>
+            <h1>Duraan Hotel</h1>
+            <h2>Fitness</h2>
+            <p>Stay active during your stay with our premium facilities</p>
+        </header>
+
+        
+        <section class="facilities">
+            <h2>Our Fitness Facilities</h2>
+            <div class="facility-grid">
+                <div class="facility-card">
+                    <img src="https://png.pngtree.com/background/20230516/original/pngtree-large-room-full-of-equipment-in-a-gym-picture-image_2611111.jpg" alt="Gym">
+                    <h3>Modern Gym</h3>
+                    <p>State-of-the-art cardio and strength equipment</p>
+                </div>
+                <div class="facility-card">
+                    <img src="https://th.bing.com/th/id/R.8f9cf4d36c7636b0562ecb1b684ebf4e?rik=LkICmgMqMR%2foew&riu=http%3a%2f%2fww1.prweb.com%2fprfiles%2f2013%2f11%2f19%2f11351831%2fLuxury+Color+LED+Swimming+Pool+and+Spa+Design+and+Installation++Bergen+County+NJ.jpg&ehk=lv4Sd35%2fKPyrYMh%2fSa7s16sdUOqXZjidYu07ZfXO3sk%3d&risl=&pid=ImgRaw&r=0" alt="Pool">
+                    <h3>Indoor Pool</h3>
+                    <p>Heated pool for swimming and relaxation</p>
+                </div>
+                <div class="facility-card">
+                    <img src="https://i0.wp.com/www.healthfitnessrevolution.com/wp-content/uploads/2015/08/iStock-944619732.jpg?fit=2121,1414&ssl=1" alt="Yoga">
+                    <h3>Yoga Studio</h3>
+                    <p>Daily classes with certified instructors</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="schedule">
+            <h2>Class Schedule</h2>
+            <div class="schedule-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Monday</th>
+                            <th>Tuesday</th>
+                            <th>Wednesday</th>
+                            <th>Thursday</th>
+                            <th>Friday</th>
+                        </tr>
+                    </thead>
+                    <tbody id="schedule-body">
+                       
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        
+<section class="booking">
+    <h2>Book a Session</h2>
+    <form id="booking-form">
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+            <label for="session">Select Session</label>
+            <select id="session" required>
+                <option value="">Choose a session</option>
+                <option value="yoga">Yoga Class</option>
+                <option value="swimming">Swimming Session</option>
+                <option value="personal">Personal Training</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="date">Date</label>
+            <input type="date" id="date" required>
+        </div>
+        <button type="submit" class="btn">Book Now</button>
+    </form>
+</section>
+    <script src="fitness.js"></script>
+</body>
+</html>

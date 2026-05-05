@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Duraan Hotel - News</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fdfdfd;
+      color: #333;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 26px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #ccc;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover, nav a.active {
+      color: #f4b400;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0 10px;
+      font-size: 36px;
+    }
+
+    .subheading {
+      text-align: center;
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .news-card {
+      background-color: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      transition: transform 0.3s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .news-content {
+      padding: 15px;
+    }
+
+    .news-content h3 {
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .news-content p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    .news-date {
+      font-size: 12px;
+      color: #999;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #1a1a1a;
+      color: #bbb;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">Duraan Hotel</div>
+      <nav>
+        <a href="#" class="active">News</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Latest News</h1>
+    <p class="subheading">Stay updated with the latest events and offers from Duraan Hotel</p>
+
+    <!-- ✅ News Grid Wrapper (was missing before) -->
+    <div class="news-grid">
+      <div class="news-card">
+        <img src="Images/chef.jpg" alt="New Executive Chef">
+        <div class="news-content">
+          <h3>Meet Our New Executive Chef</h3>
+          <p>Chef Ayaan brings 15 years of international culinary experience to our restaurant.</p>
+          <div class="news-date">Posted on March 22, 2025</div>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="Images/spa.jpg" alt="Spa Offer">
+        <div class="news-content">
+          <h3>Exclusive Spa Weekend Packages</h3>
+          <p>Enjoy up to 30% off our luxury spa treatments every weekend this April.</p>
+          <div class="news-date">Posted on March 10, 2025</div>
+        </div>
+      </div>
+
+      <div class="news-card">
+        <img src="Images/lounge.jpg" alt="Business Lounge">
+        <div class="news-content">
+          <h3>New Business Lounge Opening</h3>
+          <p>Modern workspaces with high-speed Wi-Fi and gourmet coffee—perfect for travelers.</p>
+          <div class="news-date">Posted on February 28, 2025</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+     2025 Duraan Hotel. All rights reserved.
+  </footer>
+
+</body>
+</html>

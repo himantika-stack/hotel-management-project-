@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us - Hotel Booking System</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f2f2f2;
+      color: #333;
+      padding: 2rem;
+    }
+
+    .contact-container {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+
+    .intro-text {
+      text-align: center;
+      font-size: 1rem;
+      color: #555;
+      margin-bottom: 2rem;
+    }
+
+    .contact-info, .contact-form {
+      margin-top: 1.5rem;
+    }
+
+    .contact-info p {
+      margin-bottom: 0.7rem;
+      font-size: 1rem;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    button {
+      padding: 0.8rem;
+      border: none;
+      background-color: #2363a3;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover { 
+      background-color: #75828f;
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<script>
+  const form = document.getElementById('contactForm');
+  const responseMessage = document.getElementById('responseMessage');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); 
+    
+    const name = form.name.value;
+    const email = form.email.value;
+    const message = form.message.value;
+
+
+    responseMessage.textContent = `Thank you, ${name}! Your message has been received. We'll get back to you shortly.`;
+
+    form.reset();
+  });
+</script>
+
+<body>
+
+  <div class="contact-container">
+    <h1>Contact Us</h1>
+    <p class="intro-text">
+      Have questions about your reservation, need help with booking, or want to share your experience?  
+      Our team is here 24/7 to assist you and ensure your journey with us is smooth and memorable.
+    </p>
+
+    <div class="contact-info">
+      <p><strong>📧 Email:</strong> support@duraanhotel.com</p>
+      <p><strong>📞 Phone:</strong> 9499256281</p>
+      <p><strong>🏨 Office Address:</strong> Bhiwani,Haryana, India</p>
+    </div>
+
+    <div class="contact-form">
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Full Name" required />
+        <input type="email" name="email" placeholder="Email Address" required />
+        <input type="text" name="bookingID" placeholder="Booking ID (if any)" />
+        <textarea name="message" placeholder="How can we help you?" required></textarea>
+        <button type="submit"> <a href="confirmation.html"> Send Message</a></button>
+      </form>
+      <div id="responseMessage" style="margin-top: 1rem; color: green; font-weight: bold;"></div>
+      
+    </div>
+  </div>
+
+</body>
+</html>

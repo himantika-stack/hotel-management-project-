@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Spa - Hotel Serenity</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f5f1ed;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #34495e;
+            padding: 1rem;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e6b800;
+        }
+
+        /* Main Content */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                       url('images/beauty.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .services {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .booking {
+            max-width: 600px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 0.8rem;
+            margin-top: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #34495e;
+        }
+
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Luxury Spa at Hotel Duraan</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="book.html">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div>
+            <h2>Relax, Renew, Revitalize</h2>
+            <p>Experience ultimate relaxation at our world-class spa</p>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="service-card">
+            <h3>Massage Therapy</h3>
+            <p>₹1200 - 60 min</p>
+            <p>Swedish, Deep Tissue, or Hot Stone</p>
+        </div>
+        <div class="service-card">
+            <h3>Facial Treatments</h3>
+            <p>₹1100 - 45 min</p>
+            <p>Hydrating, Anti-Aging, or Deep Cleanse</p>
+        </div>
+        <div class="service-card">
+            <h3>Body Scrubs</h3>
+            <p>₹1000 - 50 min</p>
+            <p>Salt Glow or Sugar Scrub</p>
+        </div>
+    </section>
+
+    <section class="booking" id="booking">
+        <h2>Book Your Appointment</h2>
+        <form id="bookingForm">
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="form-group">
+                <label>Date</label>
+                <input type="date" id="date" required>
+            </div>
+            <div class="form-group">
+                <label>Service</label>
+                <select id="service" required>
+                    <option value="">Select a service</option>
+                    <option value="massage">Massage Therapy</option>
+                    <option value="facial">Facial Treatment</option>
+                    <option value="scrub">Body Scrub</option>
+                </select>
+            </div>
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Hotel Duraan. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const date = document.getElementById('date').value;
+            const service = document.getElementById('service').value; // Fixed the ID typo
+    
+            // Simple validation
+            if (name && date && service) {
+                alert(`Thank you, ${name}! Your ${service} appointment is booked for ${date}.`);
+                this.reset();
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+    
+        // Smooth scrolling for navigation
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const section = document.querySelector(this.getAttribute('href'));
+                section.scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+    </body>
+    </html>

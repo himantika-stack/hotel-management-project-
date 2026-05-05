@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Duraan Hotel</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.css" integrity="sha512-UTNP5BXLIptsaj5WdKFrkFov94lDx+eBvbKyoe1YAfjeRPC+gT5kyZ10kOHCfNZqEui1sxmqvodNUx3KbuYI/A==" crossorigin="anonymous"
+    referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+
+  <header>
+    <div class="content flex_space">
+      <div class="logo">
+        <img src="images/logo.png" alt="">
+      </div>
+      <div class="navlinks">
+        <ul id="menulist">
+          <li><a href="home.html">home</a> </li>
+          <li><a href="about.html">about</a> </li>    
+          <li><a href="news.html">news</a> </li>
+          <li><a href="contact.html">contact</a> </li>
+          <li> <i class="fa fa-search"></i> </li>
+          <li> <button class="primary-btn"><a href="book.html">BOOK NOW</a></button> </li>
+        </ul>
+        <span class="fa fa-bars" onclick="menutoggle()"></span>
+      </div>
+    </div>
+  </header> 
+
+
+  <script>
+    var menulist = document.getElementById('menulist');
+    menulist.style.maxHeight = "0px";
+
+    function menutoggle() {
+      if (menulist.style.maxHeight == "0px") {
+        menulist.style.maxHeight = "100vh";
+      } else {
+        menulist.style.maxHeight = "0px";
+      }
+    }
+  </script>
+
+
+  <section class="home">
+    <div class="content">
+      <div class="owl-carousel owl-theme">
+        <div class="item">
+          <img src="images/banner-1.png" alt="">
+          <div class="text">
+            <h1>Spend Your Holiday</h1>
+            <p> Spend your holiday with ease and comfort through our Hotel Booking System. Whether you're planning a relaxing beach getaway, a city adventure, or a cozy mountain retreat, our platform offers a wide range of accommodations to suit every traveler. With a few simple clicks, you can explore top-rated hotels, compare prices, and secure your perfect stay—all from the comfort of your home. Let us take the hassle out of planning so you can focus on making unforgettable memories.
+            </p>
+            <div class="flex">
+              <button class="primary-btn2"><a href="readmore.html">READ MORE</a></button>
+              <button class="secondary-btn1"><a href="contact.html">CONTACT US</a></button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="images/banner-2.png" alt=""> 
+          <div class="text">
+            <h1>Spend Your Holiday</h1>
+            <p>Spend your holiday with ease and comfort through our Hotel Booking System. Whether you're planning a relaxing beach getaway, a city adventure, or a cozy mountain retreat, our platform offers a wide range of accommodations to suit every traveler. With a few simple clicks, you can explore top-rated hotels, compare prices, and secure your perfect stay—all from the comfort of your home. Let us take the hassle out of planning so you can focus on making unforgettable memories.
+            </p>
+            <div class="flex">
+              <button class="primary-btn2"><a href="readmore.html">READ MORE<</a></button>
+              <button class="secondary-btn1"><a href="contact.html">CONTACT US</a></button>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <img src="images/banner-3.png" alt="">
+          <div class="text">
+            <h1>Spend Your Holiday</h1>
+            <p>Spend your holiday with ease and comfort through our Hotel Booking System. Whether you're planning a relaxing beach getaway, a city adventure, or a cozy mountain retreat, our platform offers a wide range of accommodations to suit every traveler. With a few simple clicks, you can explore top-rated hotels, compare prices, and secure your perfect stay—all from the comfort of your home. Let us take the hassle out of planning so you can focus on making unforgettable memories.
+            </p>
+            <div class="flex">
+              <button class="primary-btn">READ MORE</button>
+              <button class="primary-btn">CONTACT US</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js" integrity="sha512-bPs7Ae6pVvhOSiIcyUClR7/q2OAsRiovw4vAkX+zJbw3ShAeeqezq50RIIcIURq7Oa20rW2n2q+fyXBNcU9lrw==" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.js" integrity="sha512-gY25nC63ddE0LcLPhxUJGFxa2GoIyA5FLym4UJqHDEMHjp8RET6Zn/SHo1sltt3WuVtqfyxECP38/daUc/WVEA==" crossorigin="anonymous"
+    referrerpolicy="no-referrer"></script>
+  <script>
+    $('.owl-carousel').owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: true,
+      dots: false,
+      navText: ["<i class = 'fa fa-chevron-left'></i>", "<i class = 'fa fa-chevron-right'></i>"],
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 1
+        },
+        1000: {
+          items: 1
+        }
+      }
+    })
+  </script>
+
+
+
+
+  <section class="book">
+    <div class="container flex_space">
+      <div class="text">
+        <h1> <span>Book </span> Your Rooms </h1>
+      </div>
+      <div class="form">
+        <form class="grid" id="availabilityForm">
+          <input type="date" id="arrival" name="arrival" placeholder="Arrival Date" required>
+          <input type="date" id="departure" name="departure" placeholder="Departure Date" required>
+          <input type="number" id="adults" name="adults" placeholder="Adults" min="1" required>
+          <input type="number" id="children" name="children" placeholder="Children" min="0" required>
+          <button type="submit">Check Availability</button>
+        </form>
+        
+        <script>
+          document.getElementById("availabilityForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // stop normal form submit
+        
+        
+            // Get form values
+            const arrival = document.getElementById("arrival").value;
+            const departure = document.getElementById("departure").value;
+            const adults = document.getElementById("adults").value;
+            const children = document.getElementById("children").value;
+        
+            // Redirect with query params
+            const query = new URLSearchParams({
+              arrival,
+              departure,
+              adults,
+              children
+            }).toString();
+        
+            window.location.href = "availabilityconfirm.html?" + query;
+          });
+        </script>
+        
+        </form> 
+      </div>
+    </div> 
+  </section>
+
+
+
+  <section class="about top">
+    <div class="container flex">
+      <div class="left">
+        <div class="heading">
+          <h1>WELCOME</h1>
+          <h2>Duraan Hotel</h2>
+        </div>
+        <p>Your journey to a perfect stay starts here. We’re delighted to have you with us! Whether you're traveling for business or leisure, our platform is designed to make booking your ideal hotel simple, fast, and secure. Explore a wide range of options, enjoy exclusive deals, and experience world-class hospitality—all in one place. Let us help you find your home away from home. Happy booking! </p>
+        <button class="primary-btn2"><a href="about.html">ABOUT US</a></button>
+      </div>
+      <div class="right">
+        <img src="images/about.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="counter top">
+    <div class="container grid">
+      <div class="box">
+        <h1>2500</h1>
+        <hr>
+        <span>Customer</span>
+      </div>
+      <div class="box">
+        <h1>1250</h1>
+        <hr>
+        <span>Happy Customer</span>
+      </div>
+      <div class="box">
+        <h1>150</h1>
+        <hr>
+        <span>Expert Technicians</span>
+      </div>
+      <div class="box">
+        <h1>3550</h1>
+        <hr>
+        <span>Desktop Reaired</span>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="rooms">
+    <div class="container top">
+      <div class="heading">
+        <h1>EXPOLRE</h1>
+        <h2>Our Rooms</h2>
+        <p>We provide best services all over India
+        </p>
+      </div>
+
+      <div class="content mtop">
+        <div class="owl-carousel owl-carousel1 owl-theme">
+          <div class="items">
+            <div class="image">
+              <img src="images/room-1.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Standard Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i> 
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Comfortable and affordable, our Standard Room is perfect for solo travelers or couples. Equipped with a cozy queen-size bed, free Wi-Fi, flat-screen TV, air conditioning, and an ensuite bathroom, it offers everything you need for a relaxing stay.
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1050 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-2.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Deluxe Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Spacious and stylish, the Deluxe Room offers extra comfort with a king-size bed, work desk, mini-fridge, and beautiful city or garden views. Ideal for business or leisure travelers who want a bit more space and luxury.
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3> ₹ 1200 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-3.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Family Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Tailored for families or small groups, the Family Room includes two double beds or a king and twin bed setup. There's plenty of room to relax, along with entertainment options and practical comforts like a kettle, fridge, and extra storage.
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 2050 <span> <br> Per Night </span> </h3>   
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-4.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Executive Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Located on higher floors with premium views, the Executive Room combines luxury and convenience. Guests enjoy access to exclusive services like express check-in, complimentary breakfast, and a lounge area.
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1850 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-5.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Suporior Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Our elegant Suite is designed for guests who enjoy the finer things. Featuring a separate living area, plush king-size bed, modern bathroom with a bathtub, and premium amenities—it's perfect for longer stays or special occasions
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1050 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-6.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Suporior Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Our elegant Suite is designed for guests who enjoy the finer things. Featuring a separate living area, plush king-size bed, modern bathroom with a bathtub, and premium amenities—it's perfect for longer stays or special occasions
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1050 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-7.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Suporior Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Our elegant Suite is designed for guests who enjoy the finer things. Featuring a separate living area, plush king-size bed, modern bathroom with a bathtub, and premium amenities—it's perfect for longer stays or special occasions
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1050 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/room-8.png" alt="">
+            </div>
+            <div class="text">
+              <h2>Suporior Rooms</h2>
+              <div class="rate flex">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+              </div>
+              <p>Our elegant Suite is designed for guests who enjoy the finer things. Featuring a separate living area, plush king-size bed, modern bathroom with a bathtub, and premium amenities—it's perfect for longer stays or special occasions
+              </p>
+              <div class="button flex">
+                <button class="primary-btn"><a href="book.html">BOOK NOW</a></button>
+                <h3>₹ 1050 <span> <br> Per Night </span> </h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    $('.owl-carousel1').owlCarousel({
+      loop: true,
+      margin: 40,
+      nav: true,
+      dots: false,
+      navText: ["<i class = 'fa fa-chevron-left'></i>", "<i class = 'fa fa-chevron-right'></i>"],
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 2,
+          margin: 10,
+        },
+        1000: {
+          items: 3
+        }
+      }
+    })
+  </script>
+
+
+
+  <section class="gallery">
+    <div class="container top">
+      <div class="heading">
+        <h1>PHOTOS</h1>
+        <h2>Our Gallery</h2>
+        <p>Take a visual tour of the comfort and elegance we offer. Our gallery showcases beautifully designed rooms, inviting lobbies, stunning views, <br> luxurious amenities, and serene surroundings. Whether you're dreaming of a cozy suite, a relaxing poolside afternoon, or a gourmet <br>dining experience, our photo collection gives you a glimpse of what awaits. Discover the perfect blend of style, comfort, and hospitality—see it,book it.</p>
+      </div>
+    </div>
+
+    <div class="content mtop">
+      <div class="owl-carousel owl-carousel1 owl-theme">
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-1.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-2.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-3.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-4.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-5.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-6.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-4.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-3.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-1.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+        <div class="items">
+          <div class="img">
+            <img src="images/gallery-6.png" alt="">
+          </div>
+          <div class="overlay">
+            <span class="fa fa-plus"> </span>
+            <h3>Photo Title Here.</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <script>
+    $('.owl-carousel1').owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: true,
+      dots: false,
+      autoplay: true,
+      autoplayTimeout: 1000,
+      autoplayHoverPause: true,
+      navText: ["<i class = 'fa fa-chevron-left'></i>", "<i class = 'fa fa-chevron-right'></i>"],
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 4,
+        },
+        1000: {
+          items: 6
+        }
+      }
+    })
+  </script>
+ 
+
+  <section class="services top">
+    <div class="container">
+      <div class="heading">
+        <h1>SERVICES</h1>
+        <h2>Our Services</h2>
+        <p>At our Hotel Booking System, we go beyond just finding you a place to stay—we provide a complete travel experience. From instant hotel reservations and secure payment options to 24/7 customer support and personalized recommendations, our platform is built for convenience and peace of mind. Whether you're booking a luxury suite, a family room, or a weekend getaway, we’re here to make the process seamless, reliable, and hassle-free. Let us take care of the details so you can focus on enjoying your trip.
+      </div>
+
+
+      <div class="content flex_space">
+        <div class="left grid2">
+          <div class="box">
+            <div class="text">
+              <i class="fa-solid fa-champagne-glasses"></i>
+           <a href="food.html"><h3>Delicious Food</h3></a>
+            </div> 
+          </div>
+          <div class="box">
+            <div class="text">
+              <i class="fa-solid fa-person-biking"></i>
+              <a href="fitness.html"><h3>Fitness</h3></a>
+            </div>
+          </div>
+          <div class="box">
+            <div class="text">
+              <i class="fa-solid fa-utensils"></i>
+              <a href="food.html"><h3>Inhouse Restaurant</h3></a>
+            </div>
+          </div>
+          <div class="box">
+            <div class="text">
+              <i class="fa-solid fa-spa"></i>
+             <a href="beauty.html" ><h3>Beauty Spa</h3></a>
+            </div>
+          </div>
+        </div>
+        <div class="right">
+          <img src="images/service.png" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="Customer top">
+    <div class="container">
+      <div class="owl-carousel owl-carousel2 owl-theme">
+        <div class="item">
+          <i class="fa-solid fa-quote-right"></i>
+          <p>To become the most trusted and innovative hotel booking platform, connecting people to unforgettable stays and experiences across the globe. We envision a world where finding the perfect place to stay is effortless, enjoyable, and tailored to every traveler’s unique journey.</p>
+          <h3>Duraan Hotel</h3>
+          <label>Duraan Hotel</label>
+        </div>
+        <div class="item">
+          <i class="fa-solid fa-quote-right"></i>
+          <p>To become the most trusted and innovative hotel booking platform, connecting people to unforgettable stays and experiences across the globe. We envision a world where finding the perfect place to stay is effortless, enjoyable, and tailored to every traveler’s unique journey.</p>
+          <h3>Duraan Hotel</h3>
+          <label>Duraan Hotel</label>
+        </div>
+        <div class="item">
+          <i class="fa-solid fa-quote-right"></i>
+          <p>To become the most trusted and innovative hotel booking platform, connecting people to unforgettable stays and experiences across the globe. We envision a world where finding the perfect place to stay is effortless, enjoyable, and tailored to every traveler’s unique journey.</p>
+          <h3>Duraan Hotel</h3>
+          <label>Duraan Hotel</label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script>
+    $('.owl-carousel2').owlCarousel({
+      loop: true,
+      margin: 0,
+      nav: false,
+      dots: true,
+      responsive: {
+        0: {
+          items: 1
+        },
+        768: {
+          items: 1,
+        },
+        1000: {
+          items: 1
+        }
+      }
+    })
+  </script>
+
+
+
+  <section class="news top rooms">
+    <div class="container">
+      <div class="heading">
+        <h1>NEWS</h1>
+        <h2>Our News</h2>
+        <p>Stay updated with the latest from our hotel booking platform! From exciting new hotel partnerships and travel tips to feature upgrades and exclusive deals, our News section keeps you informed and inspired. Whether we're launching a new destination, improving user experience, or sharing seasonal promotions, you'll find everything you need to enhance your travel plans right here. Check back often to see what's new! <p>
+      </div>
+
+
+      <div class="content flex">
+        <div class="left grid2">
+          <div class="items">
+            <div class="image">
+              <img src="images/blog-1.png" alt="">
+            </div>
+            <div class="text">
+              <h2> News About</h2>
+              <div class="admin flex">
+                <i class="fa fa-user"></i>
+                <label>Admin</label>
+                <i class="fa fa-heart"></i>
+                <label>500</label>
+                <i class="fa fa-comments"></i>
+              </div>
+              <p>We’re excited to announce new features on our Hotel Booking System, including faster search filters, real-time availability updates, and personalized hotel suggestions based on your preferences. We've also expanded our network to include over 500 new hotels across popular travel destinations!</p>
+            </div>
+          </div>
+          <div class="items">
+            <div class="image">
+              <img src="images/blog-2.png" alt="">
+            </div>
+            <div class="text">
+              <h2> News About</h2>
+              <div class="admin flex">
+                <i class="fa fa-user"></i>
+                <label>Admin</label>
+                <i class="fa fa-heart"></i>
+                <label>500</label>
+                <i class="fa fa-comments"></i>
+              </div>
+              <p>We’re excited to announce new features on our Hotel Booking System, including faster search filters, real-time availability updates, and personalized hotel suggestions based on your preferences. We've also expanded our network to include over 500 new hotels across popular travel destinations!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="box flex">
+            <div class="img">
+              <img src="images/blog-s1.png" alt="">
+            </div>
+            <div class="stext">
+              <h2>Premium Villa</h2>
+              <p>Escape to elegance with our handpicked collection of private villas. Perfect for families, couples, or groups, each villa offers spacious living, stylish interiors, and all the comforts of home—plus a touch of luxury
+              </p>
+            </div>
+          </div>
+          <div class="box flex">
+            <div class="img">
+              <img src="images/blog-s2.png" alt="">
+            </div>
+            <div class="stext">
+              <h2>Our Tour</h2>
+              <p>Turn your stay into an unforgettable adventure with our curated tour experiences. From guided city walks and cultural landmarks to thrilling outdoor excursions and hidden gems, we help you discover the best each destination has to offer.
+              </p>
+            </div>
+          </div>
+          <div class="box flex">
+            <div class="img">
+              <img src="images/blog-s3.png" alt="">
+            </div>
+            <div class="stext">
+              <h2>Delight Food</h2>
+              <p>Indulge in a world of flavors with the exceptional dining experiences offered by our partner hotels. From gourmet restaurants and local delicacies to international cuisines and room service delights, there's something to satisfy every craving.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="newsletter mtop">
+    <div class="container flex_space">
+      <h1>Subscribe to Our Newsletter</h1>
+      <input type="text" placeholder="Your Email">
+      <input type="text" value="Subscribe">
+    </div>
+  </section>
+
+
+  <footer>
+    <div class="container grid">
+      <div class="box">
+        <img src="images/logo-2.png" alt="">
+        <p><b>HOTELS</b></p>
+
+        <div class="icon">
+          <i class="fa fa-facebook-f"></i>
+          <i class="fa fa-instagram"></i>
+          <i class="fa fa-twitter"></i>
+          <i class="fa fa-youtube"></i>
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Links</h2>
+        <ul>
+          <li>Company History</li>
+          <li>About Us</li>
+          <li>Contact Us</li>
+          <li>Services</li>
+          <li>Privacy Policy</li>
+        </ul>
+      </div>
+
+      <div class="box">
+        <h2>Contact Us</h2>
+        <p>We’re here to help you every step of the way. Whether you have questions about your booking, need assistance with your travel plans, or simply want to share feedback, our support team is just a message away.
+        </p>
+        <i class="fa fa-location-dot"></i>
+        <label>Delhi </label> <br>
+        <i class="fa fa-phone"></i>
+        <label>99918xxxxx</label> <br>
+        <i class="fa fa-envelope"></i>
+        <label>ddhotel@gmail.com</label> <br>
+      </div>
+    </div>
+  </footer>
+
+  <div class="legal">
+    <p class="container">Copyright (c) 2025 Copyright Holder All Rights Reserved.</p>
+  </div>
+
+
+
+  <script src="https://kit.fontawesome.com/032d11eac3.js" crossorigin="anonymous"></script>
+  <script>
+      document.getElementById("availabilityForm").addEventListener("submit", function(event) {
+        event.preventDefault(); // Prevent form from submitting normally
+    
+        const arrival = document.getElementById("arrival").value;
+        const departure = document.getElementById("departure").value;
+        const adults = parseInt(document.getElementById("adults").value);
+        const children = parseInt(document.getElementById("children").value);
+        const summaryDiv = document.getElementById("summary");
+    
+        // Clear previous summary
+        summaryDiv.innerHTML = '';
+    
+        // Validate data using if...else
+        if (!arrival || !departure || isNaN(adults) || isNaN(children)) {
+          summaryDiv.style.color = "red";
+          summaryDiv.innerHTML = "Please fill in all fields correctly.";
+        } else if (new Date(departure) <= new Date(arrival)) {
+          summaryDiv.style.color = "red";
+          summaryDiv.innerHTML = "Departure date must be after arrival date.";
+        } else if (adults < 1) {
+          summaryDiv.style.color = "red";
+          summaryDiv.innerHTML = "At least one adult is required.";
+        } else {
+          // All data is valid — show the summary
+          summaryDiv.style.color = "green";
+          summaryDiv.innerHTML = `
+            <h3>Booking Summary</h3>
+            <p><strong>Arrival Date:</strong> ${arrival}</p>
+            <p><strong>Departure Date:</strong> ${departure}</p>
+            <p><strong>Adults:</strong> ${adults}</p>
+            <p><strong>Children:</strong> ${children}</p>
+            <p>✅ All inputs look good. Redirecting...</p>
+          `;
+    
+          // Optional: Delay then redirect
+          setTimeout(() => {
+            const queryParams = new URLSearchParams({
+              arrival,
+              departure,
+              adults,
+              children
+            }).toString();
+    
+            window.location.href = `availabilityconfirm.html?${queryParams}`;
+          }, 2000); // 2-second pause to let user see the summary
+        }
+      });
+
+  </script>
+</body>
+
+</html>

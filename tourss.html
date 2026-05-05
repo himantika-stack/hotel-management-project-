@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Duraan Hotel - Tours</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 20px 0;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 26px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #ccc;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover, nav a.active {
+      color: #4fc3f7;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0 10px;
+      font-size: 36px;
+    }
+
+    .subheading {
+      text-align: center;
+      color: #777;
+      margin-bottom: 40px;
+    }
+
+    .tour-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .tour-item {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .tour-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .tour-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .tour-info {
+      padding: 15px;
+    }
+
+    .tour-info h3 {
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .tour-info p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background-color: #1a1a1a;
+      color: #bbb;
+      margin-top: 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">Duraan Hotel</div>
+      <nav>
+        
+        <a href="#" class="active">Tours</a>
+    
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Explore With Us</h1>
+    <p class="subheading">Unforgettable tours curated by Duraan Hotel just for you</p>
+
+    <div class="tour-grid">
+      <div class="tour-item">
+        <img src="Images/safari.jpg" alt="Desert Safari">
+        <div class="tour-info">
+          <h3>Desert Safari</h3>
+          <p>Experience the thrill of dune bashing and sunset views in the golden desert.</p>
+        </div>
+      </div>
+
+      <div class="tour-item">
+        <img src="Images/beach.jpg" alt="Beach Escape">
+        <div class="tour-info">
+          <h3>Beach Escape</h3>
+          <p>Relax and unwind on pristine white sands by the turquoise ocean.</p>
+        </div>
+      </div>
+
+      <div class="tour-item">
+        <img src="Images/culturalvillage.jpg" alt="Cultural Village Tour">
+        <div class="tour-info">
+          <h3>Cultural Village Tour</h3>
+          <p>Discover local traditions, crafts, and cuisine in a guided village visit.</p>
+        </div>
+      </div>
+
+      <div class="tour-item">
+        <img src="Images/mountain.jpg" alt="Mountain Hike">
+        <div class="tour-info">
+          <h3>Mountain Hike</h3>
+          <p>Hike through breathtaking landscapes and enjoy panoramic summit views.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 Duraan Hotel. All rights reserved.
+  </footer>
+
+</body>
+</html>

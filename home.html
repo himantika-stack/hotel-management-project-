@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duraan Hotel Booking System</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://api.fishhotels.com/api/sites/d84ca845-64d3-4d51-8e17-8d1582179e31/media-images/enfused---mg-3438-dxo.jpg?cw=1866&ch=1333&cx=67&cy=0&s=m&w=700&h=500') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.8rem;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 1.5rem;
+      max-width: 700px;
+    }
+
+    header a.button {
+      padding: 0.8rem 1.5rem;
+      background-color: #e67e22;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1rem;
+      border-radius: 30px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+      transition: background 0.3s ease, transform 0.3s ease;
+    }
+
+    header a.button:hover {
+      background-color: #cf711f;
+      transform: scale(1.05);
+    }
+
+    nav {
+      background: #2c3e50;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 1rem;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #e67e22;
+    }
+
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #2c3e50;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 0.5rem;
+    }
+
+    section p {
+      margin-bottom: 1.5rem;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #2c3e50;
+      color: white;
+      padding: 1rem 0;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      nav a {
+        display: block;
+        margin: 0.5rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Duraan Hotel</h1>
+    <p>Experience luxury, comfort, and unforgettable moments at our premium hotel destinations. Book your dream stay now!</p>
+    <a href="book.html" class="button">Book Now</a>
+  </header>
+
+  <nav>
+    <a href="about.html">About</a>
+    <a href="rooms.html">Rooms</a>
+    <a href="services.html">Services</a>
+    <a href="villa.html">Villas</a>
+    <a href="food.html">Food</a>
+    <a href="tourss.html">Tours</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Spend your holiday with ease and comfort through our Hotel Booking System. Whether you're planning a relaxing beach getaway or a city adventure, we help you find the perfect stay effortlessly.</p>
+  </section>
+
+  <section id="rooms">
+    <h2>Rooms</h2>
+    <p>Choose from Standard, Deluxe, Executive, and Family Rooms—each offering comfort, cleanliness, and convenience. Enjoy amenities like free Wi-Fi, air conditioning, and scenic views.</p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <p>We offer instant hotel booking, secure online payments, customizable room preferences, local experiences, airport transfers, and 24/7 concierge support.</p>
+  </section>
+
+  <section id="villas">
+    <h2>Villas</h2>
+    <p>Relax in style in our luxury villas. Spacious interiors, serene locations, private pools, and elite services offer the perfect escape from your daily routine.</p>
+  </section>
+
+  <section id="food">
+    <h2>Food</h2>
+    <p>Indulge in a world of flavors with our curated menus, local specialties, and international cuisine served fresh at our hotel restaurants and through room service.</p>
+  </section>
+
+  <section id="tours">
+    <h2>Tours</h2>
+    <p>Book guided tours directly from our platform and explore historical landmarks, hidden gems, adventure trails, and cultural highlights of your destination.</p>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Browse through snapshots of our luxurious rooms, scenic villas, cozy lounges, vibrant restaurants, and picturesque surroundings to see what awaits you.</p>
+  </section>
+
+  <section id="news">
+    <h2>Our News</h2>
+    <p>Check out the latest news, offers, seasonal discounts, and platform updates to stay informed about what's new at Duraan Hotel Booking System.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions or need assistance? Our customer care is here for you 24/7. Email us at <strong>support@duraanhotel.com</strong> or call <strong>+1 (800) 123-4567</strong>.</p>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Duraan Hotel Booking System. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
+
